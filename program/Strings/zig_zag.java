@@ -1,3 +1,5 @@
+Problem 6--> ZigZag Conversion
+
 class Solution {
     public String convert(String s, int numRows) {
         // Edge case: if there is only 1 row or fewer characters than rows, no zigzag happens
